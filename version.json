@@ -1,0 +1,21 @@
+{
+  "latestVersion": "1.03",
+  "latestCode": 144,
+  "changelog": "1. 公网更新源全面切换为国内直连多节点 CDN（jsDelivr / Fastly / Cloudflare 并发容灾），彻底解决 GitHub API HTTP 403 限流问题\n2. 新增国内加速下载通道（gh-proxy）与 GitHub 官方直链双通道下载，国内无需代理即可检查更新与下载安装包\n3. 优化启动更新检测策略与中文错误提示",
+  "android": {
+    "version": "1.03",
+    "versionCode": 144,
+    "name": "Guandan-V13.apk",
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-V13.apk",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-V13.apk",
+    "size": 5452697
+  },
+  "pc": {
+    "version": "1.03",
+    "versionCode": 144,
+    "name": "Guandan-PC.zip",
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-PC.zip",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-PC.zip",
+    "size": 5353239
+  }
+}
