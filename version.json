@@ -1,21 +1,21 @@
 {
-  "latestVersion": "1.04",
-  "latestCode": 145,
-  "changelog": "1. 新增 AI 牌局数据库：每局结束自动记录完整可重放牌谱（4×27 初始手牌、进贡/还供/抗贡、全量出牌动作与耗时、胜负名次），为后续 AI 出牌算法迭代提供高质量训练数据\n2. 本地 + 云端双轨存储：所有端自动写入本机 IndexedDB（电脑端同时落盘至 data/matches.jsonl），联网后静默汇总至 Supabase 免费云端 PostgreSQL 数据库（严格只写 RLS 保护隐私）\n3. 设置中新增「牌局数据库」管理面板：支持查看本地已采集局数与同步状态、一键立即同步、导出 JSONL 数据集，以及自由开关数据采集\n4. 配套离线 AI 训练数据转换脚本 scripts/export_ai_dataset.py，一键将牌谱重放校验并导出为 (state, action, reward) 样本",
+  "latestVersion": "1.05",
+  "latestCode": 146,
+  "changelog": "1. AI 出牌引擎全面升级至大师级：引入无损拆三带二、牌权盈余出炸、进还贡上限推理、上家省王/下家报单报双顶大与对家出小顶中\n2. 新增 1v1 残局 Alpha-Beta 精确必胜求解器 + 中后盘极速缓存信念蒙特卡洛推演（PIMC），千局独立镜像复式评测双上率翻倍领先旧版，单手平均仅 2.4ms\n3. 设置页新增「AI 难度」三档切换（休闲 / 进阶 / 大师，默认大师）\n4. 配套本地千局镜像复式 AI 评测擂台脚本 scripts/ai_arena.ps1",
   "android": {
-    "version": "1.04",
-    "versionCode": 145,
+    "version": "1.05",
+    "versionCode": 146,
     "name": "Guandan-V13.apk",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-V13.apk",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-V13.apk",
-    "size": 5456791
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-V13.apk",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-V13.apk",
+    "size": 5473175
   },
   "pc": {
-    "version": "1.04",
-    "versionCode": 145,
+    "version": "1.05",
+    "versionCode": 146,
     "name": "Guandan-PC.zip",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-PC.zip",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-PC.zip",
-    "size": 5358652
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-PC.zip",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-PC.zip",
+    "size": 5368381
   }
 }
