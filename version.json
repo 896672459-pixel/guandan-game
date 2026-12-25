@@ -1,21 +1,21 @@
 {
-  "latestVersion": "1.03",
-  "latestCode": 144,
-  "changelog": "1. 公网更新源全面切换为国内直连多节点 CDN（jsDelivr / Fastly / Cloudflare 并发容灾），彻底解决 GitHub API HTTP 403 限流问题\n2. 新增国内加速下载通道（gh-proxy）与 GitHub 官方直链双通道下载，国内无需代理即可检查更新与下载安装包\n3. 优化启动更新检测策略与中文错误提示",
+  "latestVersion": "1.04",
+  "latestCode": 145,
+  "changelog": "1. 新增 AI 牌局数据库：每局结束自动记录完整可重放牌谱（4×27 初始手牌、进贡/还供/抗贡、全量出牌动作与耗时、胜负名次），为后续 AI 出牌算法迭代提供高质量训练数据\n2. 本地 + 云端双轨存储：所有端自动写入本机 IndexedDB（电脑端同时落盘至 data/matches.jsonl），联网后静默汇总至 Supabase 免费云端 PostgreSQL 数据库（严格只写 RLS 保护隐私）\n3. 设置中新增「牌局数据库」管理面板：支持查看本地已采集局数与同步状态、一键立即同步、导出 JSONL 数据集，以及自由开关数据采集\n4. 配套离线 AI 训练数据转换脚本 scripts/export_ai_dataset.py，一键将牌谱重放校验并导出为 (state, action, reward) 样本",
   "android": {
-    "version": "1.03",
-    "versionCode": 144,
+    "version": "1.04",
+    "versionCode": 145,
     "name": "Guandan-V13.apk",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-V13.apk",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-V13.apk",
-    "size": 5452697
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-V13.apk",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-V13.apk",
+    "size": 5456791
   },
   "pc": {
-    "version": "1.03",
-    "versionCode": 144,
+    "version": "1.04",
+    "versionCode": 145,
     "name": "Guandan-PC.zip",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-PC.zip",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.03/Guandan-PC.zip",
-    "size": 5353239
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-PC.zip",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.04/Guandan-PC.zip",
+    "size": 5358652
   }
 }
