@@ -1,21 +1,21 @@
 {
-  "latestVersion": "1.05",
-  "latestCode": 146,
-  "changelog": "1. AI 出牌引擎全面升级至大师级：引入无损拆三带二、牌权盈余出炸、进还贡上限推理、上家省王/下家报单报双顶大与对家出小顶中\n2. 新增 1v1 残局 Alpha-Beta 精确必胜求解器 + 中后盘极速缓存信念蒙特卡洛推演（PIMC），千局独立镜像复式评测双上率翻倍领先旧版，单手平均仅 2.4ms\n3. 设置页新增「AI 难度」三档切换（休闲 / 进阶 / 大师，默认大师）\n4. 配套本地千局镜像复式 AI 评测擂台脚本 scripts/ai_arena.ps1",
+  "latestVersion": "1.06",
+  "latestCode": 147,
+  "changelog": "1. AI 全面迈入第三阶段（DanZero-Hybrid 自博弈神经网络引擎）：内置经 61,000 局纯自博弈深度蒙特卡洛强化学习训练的 72 维 Int8 动作价值网络 Q(s,a)，仅 23KB 纯本地离线毫秒级推理\n2. 神经网络与 1v1 残局 Alpha-Beta 求解、中后盘信念 PIMC 融合仲裁（中前盘高置信神经接管 + 后盘 0.72×PIMC + 0.28×Q_θ 联合决策），在独立镜像复式验收中同时领先 V1.05 大师与 V1 基线\n3. 局内「提示」同步接入神经网络大师推荐\n4. 配套 16 核自博弈训练源码 scripts/GuandanTrainer.java 与量化权重 scripts/guandan_nn_weights.json",
   "android": {
-    "version": "1.05",
-    "versionCode": 146,
+    "version": "1.06",
+    "versionCode": 147,
     "name": "Guandan-V13.apk",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-V13.apk",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-V13.apk",
-    "size": 5473175
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-V13.apk",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-V13.apk",
+    "size": 5542809
   },
   "pc": {
-    "version": "1.05",
-    "versionCode": 146,
+    "version": "1.06",
+    "versionCode": 147,
     "name": "Guandan-PC.zip",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-PC.zip",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.05/Guandan-PC.zip",
-    "size": 5368381
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-PC.zip",
+    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-PC.zip",
+    "size": 5414554
   }
 }
