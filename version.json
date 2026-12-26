@@ -1,30 +1,30 @@
 {
-    "version":  "1.07",
-    "versionCode":  148,
-    "date":  "2026-12-26",
-    "changelog":  "1. 升级满血版 DanZero-Pro 大师 AI 引擎：神经网络扩容至 88 维 50,561 参数（192→128→64→1），经 5 代 55,000 局（约 320 万决策步）自博弈训练并采用 IEEE 754 无损 Float16 权重，告别 Int8 量化损失\n2. 全面解除思考预算限制：深度手牌规划（320–600 步）、16 张 / 32,000 节点精确 1v1 Alpha-Beta 残局求解、80–120 平行世界 220ms 深度 PIMC 搜索（内置支持三带二洁净拆解的 smartPlayStep 与单/对/三张多牌型信念采样）\n3. 真实 V8 引擎 200 局独立复式盲测稳定领先 V1.06 大师（+0.230 级，43胜28平29负），局内「提示」同步升级为满血神经网络推荐",
+    "version":  "1.08",
+    "versionCode":  149,
+    "date":  "2026-12-27",
+    "changelog":  "1. AI 重大架构升级（DanZero-Grandmaster 宗师级三网络引擎，合计 203,249 无损 Float16 参数）：新增 256 维 119.5K 多任务残差网络 ResNet（含级牌无关精准张数、近 8 手历史序列、过关局目标感知及 Q/头游/双上三预测头），与 88 维 50.5K 深度 MLP 异构集成，并首次引入 128 维 33.1K 独立读牌 Belief 网络（36 万上帝视角样本监督训练）\n2. 搜索与拆牌全面进化：26 候选多方案动态拆牌（含逢人配专项）、早中盘一轮神经网络截断前瞻（1-Trick Neural-Truncated PIMC）、两阶段 168 平行世界信念搜索、三人残局世界级 Alpha-Beta、40,000 节点 1v1 精确求解、报单/报双紧急拆牌卡位、神经网络辅助还贡与单机 Web Worker 后台零卡顿预计算\n3. 真实 V8 引擎 90 局三批次独立复式盲测全部获胜，全面领先 V1.07 满血版（胜率 55.6%、双上率 30.0% vs 25.6%、场均净赢 +0.244 级、19胜16平10负）",
     "android":  {
-                    "version":  "1.07",
-                    "versionCode":  148,
+                    "version":  "1.08",
+                    "versionCode":  149,
                     "name":  "Guandan-V13.apk",
-                    "size":  5792664,
-                    "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-V13.apk",
-                    "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-V13.apk"
+                    "size":  6726553,
+                    "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-V13.apk",
+                    "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-V13.apk"
                 },
     "pc":  {
-               "version":  "1.07",
-               "versionCode":  148,
+               "version":  "1.08",
+               "versionCode":  149,
                "name":  "Guandan-PC.zip",
-               "size":  11435604,
-               "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-PC.zip",
-               "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-PC.zip"
+               "size":  13307181,
+               "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-PC.zip",
+               "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-PC.zip"
            },
     "web":  {
-                "version":  "1.07",
-                "versionCode":  148,
+                "version":  "1.08",
+                "versionCode":  149,
                 "name":  "Guandan-Web-Standalone.html",
-                "size":  7616392,
-                "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-Web-Standalone.html",
-                "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-Web-Standalone.html"
+                "size":  8056352,
+                "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-Web-Standalone.html",
+                "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-Web-Standalone.html"
             }
 }
