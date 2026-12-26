@@ -1,21 +1,30 @@
 {
-  "latestVersion": "1.06",
-  "latestCode": 147,
-  "changelog": "1. AI 全面迈入第三阶段（DanZero-Hybrid 自博弈神经网络引擎）：内置经 61,000 局纯自博弈深度蒙特卡洛强化学习训练的 72 维 Int8 动作价值网络 Q(s,a)，仅 23KB 纯本地离线毫秒级推理\n2. 神经网络与 1v1 残局 Alpha-Beta 求解、中后盘信念 PIMC 融合仲裁（中前盘高置信神经接管 + 后盘 0.72×PIMC + 0.28×Q_θ 联合决策），在独立镜像复式验收中同时领先 V1.05 大师与 V1 基线\n3. 局内「提示」同步接入神经网络大师推荐\n4. 配套 16 核自博弈训练源码 scripts/GuandanTrainer.java 与量化权重 scripts/guandan_nn_weights.json",
-  "android": {
-    "version": "1.06",
-    "versionCode": 147,
-    "name": "Guandan-V13.apk",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-V13.apk",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-V13.apk",
-    "size": 5542809
-  },
-  "pc": {
-    "version": "1.06",
-    "versionCode": 147,
-    "name": "Guandan-PC.zip",
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-PC.zip",
-    "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.06/Guandan-PC.zip",
-    "size": 5414554
-  }
+    "version":  "1.07",
+    "versionCode":  148,
+    "date":  "2026-12-26",
+    "changelog":  "1. 升级满血版 DanZero-Pro 大师 AI 引擎：神经网络扩容至 88 维 50,561 参数（192→128→64→1），经 5 代 55,000 局（约 320 万决策步）自博弈训练并采用 IEEE 754 无损 Float16 权重，告别 Int8 量化损失\n2. 全面解除思考预算限制：深度手牌规划（320–600 步）、16 张 / 32,000 节点精确 1v1 Alpha-Beta 残局求解、80–120 平行世界 220ms 深度 PIMC 搜索（内置支持三带二洁净拆解的 smartPlayStep 与单/对/三张多牌型信念采样）\n3. 真实 V8 引擎 200 局独立复式盲测稳定领先 V1.06 大师（+0.230 级，43胜28平29负），局内「提示」同步升级为满血神经网络推荐",
+    "android":  {
+                    "version":  "1.07",
+                    "versionCode":  148,
+                    "name":  "Guandan-V13.apk",
+                    "size":  5792664,
+                    "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-V13.apk",
+                    "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-V13.apk"
+                },
+    "pc":  {
+               "version":  "1.07",
+               "versionCode":  148,
+               "name":  "Guandan-PC.zip",
+               "size":  11435604,
+               "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-PC.zip",
+               "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-PC.zip"
+           },
+    "web":  {
+                "version":  "1.07",
+                "versionCode":  148,
+                "name":  "Guandan-Web-Standalone.html",
+                "size":  7616392,
+                "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-Web-Standalone.html",
+                "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.07/Guandan-Web-Standalone.html"
+            }
 }
