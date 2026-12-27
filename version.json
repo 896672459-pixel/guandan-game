@@ -1,30 +1,30 @@
 {
-    "version":  "1.08",
-    "versionCode":  149,
-    "date":  "2026-12-27",
-    "changelog":  "1. AI 重大架构升级（DanZero-Grandmaster 宗师级三网络引擎，合计 203,249 无损 Float16 参数）：新增 256 维 119.5K 多任务残差网络 ResNet（含级牌无关精准张数、近 8 手历史序列、过关局目标感知及 Q/头游/双上三预测头），与 88 维 50.5K 深度 MLP 异构集成，并首次引入 128 维 33.1K 独立读牌 Belief 网络（36 万上帝视角样本监督训练）\n2. 搜索与拆牌全面进化：26 候选多方案动态拆牌（含逢人配专项）、早中盘一轮神经网络截断前瞻（1-Trick Neural-Truncated PIMC）、两阶段 168 平行世界信念搜索、三人残局世界级 Alpha-Beta、40,000 节点 1v1 精确求解、报单/报双紧急拆牌卡位、神经网络辅助还贡与单机 Web Worker 后台零卡顿预计算\n3. 真实 V8 引擎 90 局三批次独立复式盲测全部获胜，全面领先 V1.07 满血版（胜率 55.6%、双上率 30.0% vs 25.6%、场均净赢 +0.244 级、19胜16平10负）",
-    "android":  {
-                    "version":  "1.08",
-                    "versionCode":  149,
-                    "name":  "Guandan-V13.apk",
-                    "size":  6726553,
-                    "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-V13.apk",
-                    "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-V13.apk"
-                },
-    "pc":  {
-               "version":  "1.08",
-               "versionCode":  149,
-               "name":  "Guandan-PC.zip",
-               "size":  13307181,
-               "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-PC.zip",
-               "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-PC.zip"
-           },
-    "web":  {
-                "version":  "1.08",
-                "versionCode":  149,
-                "name":  "Guandan-Web-Standalone.html",
-                "size":  8056352,
-                "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-Web-Standalone.html",
-                "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.08/Guandan-Web-Standalone.html"
-            }
+    "version": "1.09",
+    "versionCode": 150,
+    "date": "2026-12-27",
+    "changelog": "1. AI 专家迭代大升级（DanZero-Apex 巅峰级三网络引擎）：采用 AlphaZero 式 10/14 平行世界 Belief-PIMC 专家迭代（ExIt）+ 双倍对偶去方差自博弈 + EMA 权重平滑，累计 90,000 局搜索蒸馏续训，同步进化 ResNet256 + MLP88 + Belief128 全部 203,249 个无损 Float16 参数（读牌 Belief 交叉熵再降至 0.9608，纯 0-ply 1,000 局盲测 182胜186平132负、净胜 +0.148 级）\n2. 搜索层全面满血进化：新增防双下/抢双下炸弹护栏、候选集扩容、两阶段 220 平行世界信念 PIMC（早中盘 40 / 中盘 160 / 残局 220）、三人残局世界级 Alpha-Beta（<=13张 / 1,800节点）、45,000 节点 1v1 精确求解并新增 180ms 硬性时钟熔断保护防止极端逢人配牌型卡顿\n3. 真实 Chromium V8 引擎 180 局六批次独立复式盲测全面击败 V1.08 宗师版（胜率 55.0%、双上 23.9% vs 双下 20.6%、场均净赢 +0.150 级、30胜38平22负），对阵 V1 旧版基线 50 局胜率达 62.0%、双上 38.0% vs 双下 12.0%、场均净赢 +0.820 级（z=+3.30）",
+    "android": {
+        "version": "1.09",
+        "versionCode": 150,
+        "name": "Guandan-V13.apk",
+        "size": 6726554,
+        "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.09/Guandan-V13.apk",
+        "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.09/Guandan-V13.apk"
+    },
+    "pc": {
+        "version": "1.09",
+        "versionCode": 150,
+        "name": "Guandan-PC.zip",
+        "size": 13308125,
+        "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.09/Guandan-PC.zip",
+        "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.09/Guandan-PC.zip"
+    },
+    "web": {
+        "version": "1.09",
+        "versionCode": 150,
+        "name": "Guandan-Web-Standalone.html",
+        "size": 8057273,
+        "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.09/Guandan-Web-Standalone.html",
+        "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.09/Guandan-Web-Standalone.html"
+    }
 }
