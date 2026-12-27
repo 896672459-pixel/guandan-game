@@ -1,30 +1,30 @@
 {
-    "version":  "1.11",
-    "versionCode":  152,
+    "version":  "1.12",
+    "versionCode":  153,
     "date":  "2026-12-28",
-    "changelog":  "1. 新增「真人牌谱回放」系统：主界面直达云端 Supabase 牌谱数据库（支持按胜负/双上/渠道/局号分页筛选，同时支持离线查看本机牌谱），完整还原四家初始手牌、进还贡与逐手出牌；支持上帝视角明牌/玩家视角切换、进度条拖拽、多倍速播放与「🤖 AI 大师单步复盘」（实时调用 DanZero-Titan 引擎对比实战出牌并给出炸弹纪律/逢人配/节奏点评）\n2. 新增「掼蛋学院 · AI 大师实战教程」：基于 DanZero-Titan 牌理与 132 局实战数据编写五大章节（理牌与逢人配、开局与炸弹纪律、进阶算牌与过牌上限、团队配合与进还贡、残局必走链与过A），内置 111 张可视化牌面案例拆解与 10 道实战交互测验（自动记录通关进度）\n3. AI 引擎再进化（DanZero-Titan+）：50 万局面精炼 Belief128 读牌网络（交叉熵再破纪录降至 0.9539），中残局升级至 320 平行世界高精度信念 PIMC（收紧早停阈值 0.65→0.85），1v1 精确残局求解扩展至 18 张/80,000 节点；120 局 V8 真实复式对抗稳压 V1.10（+0.042 级/局，单步均耗 40.3ms），对阵 V1 基线 100 局胜率 68.0%、双上 39% vs 双下 7%、场均净赢 +1.070 级",
+    "changelog":  "1. 修复云端牌谱库查询权限：Supabase 数据库已开放只读查询授权（保留禁改禁删安全策略）并优化客户端请求头，现可直接检索全部 132+ 局历史云端牌谱并支持筛选分页\n2. 重构「沉浸式游戏牌桌回放」：点开任意云端或本机牌谱直接进入真实游戏牌桌界面回放，完整保留所选牌桌与牌面皮肤、真实头像、实时记牌器、扇形手牌、上帝视角明牌（点击任意头像可旋转底部视角）、出牌动画与中文语音播报，并在底部内置黑金播放控制条与可随时呼出的「🤖 AI 大师单步复盘」及「📜 逐手记录跳转」浮层\n3. 修复「掼蛋学院」横屏文字遮挡问题：消除全局导航定位样式冲突，横屏模式下自动切换为紧凑顶栏 5 章横向切换条与全宽清晰排版，桌面与手机横屏均零遮挡",
     "android":  {
-                    "version":  "1.11",
-                    "versionCode":  152,
+                    "version":  "1.12",
+                    "versionCode":  153,
                     "name":  "Guandan-V13.apk",
                     "size":  7312282,
-                    "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.11/Guandan-V13.apk",
-                    "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.11/Guandan-V13.apk"
+                    "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.12/Guandan-V13.apk",
+                    "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.12/Guandan-V13.apk"
                 },
     "pc":  {
-               "version":  "1.11",
-               "versionCode":  152,
+               "version":  "1.12",
+               "versionCode":  153,
                "name":  "Guandan-PC.zip",
-               "size":  14474337,
-               "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.11/Guandan-PC.zip",
-               "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.11/Guandan-PC.zip"
+               "size":  14478729,
+               "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.12/Guandan-PC.zip",
+               "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.12/Guandan-PC.zip"
            },
     "web":  {
-                "version":  "1.11",
-                "versionCode":  152,
+                "version":  "1.12",
+                "versionCode":  153,
                 "name":  "Guandan-Web-Standalone.html",
-                "size":  8399137,
-                "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.11/Guandan-Web-Standalone.html",
-                "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.11/Guandan-Web-Standalone.html"
+                "size":  8410487,
+                "url":  "https://github.com/896672459-pixel/guandan-game/releases/download/v1.12/Guandan-Web-Standalone.html",
+                "mirrorUrl":  "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/v1.12/Guandan-Web-Standalone.html"
             }
 }
