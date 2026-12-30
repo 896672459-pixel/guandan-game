@@ -1,0 +1,36 @@
+name: Publish and verify both Card Hall updates
+on:
+  push:
+    branches: [distribution/hall-v1.01-publish]
+    paths: [publish_hall101.py, .github/workflows/publish-both.yml]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: card-hall-101-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == '896672459-pixel/guandan-game' && github.actor == '896672459-pixel'
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: fb5a18a9ddff25cf70ea2047790d8955e4c61b26
+          path: bridge
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: 66770c3fa21d2ed566f035bfdfa9d6c4247727bc
+          path: latest
+      - name: Check six files, retire pending candidates and activate both verified downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: 1
+          PYTHONUTF8: 1
+        run: python -X utf8 publish_hall101.py --publish --supersede
