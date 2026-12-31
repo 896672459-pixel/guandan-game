@@ -1,31 +1,31 @@
 {
-  "version": "1.02.0",
-  "versionCode": 159,
+  "version": "1.03.0",
+  "versionCode": 160,
   "date": "2026-12-31",
-  "changelog": "原掼蛋可一步更新至纸牌游戏大厅 V1.02，无需安装 V1.00。更新界面显示的 V1.02.0 是兼容标签，安装后即 V1.02。新增11套牌面与全牌鉴赏，德州支持2至9人环桌对局，荷官居中发牌。优化掼蛋、斗地主与德州决策。",
+  "changelog": "直接升级到纸牌游戏大厅 V1.03，无需安装中间版本。V1.03.0 是兼容标签，安装后显示 V1.03。斗地主新增滨水城市牌桌、常驻记牌器、手动组牌、拆组、一键理牌与按大小排序；统一斗地主和德州扑克操作按钮风格。",
   "android": {
-    "version": "1.02.0",
-    "versionCode": 159,
+    "version": "1.03.0",
+    "versionCode": 160,
     "name": "Guandan-V13.apk",
-    "size": 21796428,
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.02.0/Guandan-V13.apk",
-    "sha256": "37ab4be4d544854f7d9e409e880239ce694e282f00b21dcf88e73ac44312b62b"
+    "size": 22177356,
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03.0/Guandan-V13.apk",
+    "sha256": "29e6f8f135cceb655e90dbde9698501677ef00583015a1b046a180598ff29051"
   },
   "pc": {
-    "version": "1.02.0",
-    "versionCode": 159,
+    "version": "1.03.0",
+    "versionCode": 160,
     "name": "Guandan-PC.zip",
-    "size": 44225427,
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.02.0/Guandan-PC.zip",
-    "sha256": "019cda898ab45401aa68f2657e56f762c4899a0ef55270b0a87c70141db1d119"
+    "size": 44986553,
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03.0/Guandan-PC.zip",
+    "sha256": "07fcb1c3ce122840796569570cf057f9a6c69455f56599ff4d48a36b2d131630"
   },
   "web": {
-    "version": "1.02.0",
-    "versionCode": 159,
+    "version": "1.03.0",
+    "versionCode": 160,
     "name": "Guandan-Web-Standalone.html",
-    "size": 27749298,
-    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.02.0/Guandan-Web-Standalone.html",
-    "sha256": "739690ffd52982401ebd26222b643492973ca47ccec52b3a3822c71ccb3395fd"
+    "size": 28268423,
+    "url": "https://github.com/896672459-pixel/guandan-game/releases/download/v1.03.0/Guandan-Web-Standalone.html",
+    "sha256": "3440df7667258b9e8587a190fcf648429f9d32d0586d5d4ca07106a45d9d41aa"
   },
   "hall": {
     "version": "1.03",
