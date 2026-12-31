@@ -31,36 +31,36 @@
     "sha256": "19c711d26ddd2642d348516803be751ef9680e1ac966afe929e187dc548997f0"
   },
   "hall": {
-    "version": "1.01",
-    "versionCode": 158,
+    "version": "1.02",
+    "versionCode": 159,
     "date": "2026-12-31",
-    "changelog": "掼蛋出完牌自动跟随队友视角，新局默认按点数摆牌，一键理牌优先保护炸弹和相近牌力的三带二。德州新增荷官。结合真人掼蛋牌谱和两种新玩法的模拟对局优化 AI。",
+    "changelog": "新增11套牌面与全牌鉴赏，德州支持2至9人环桌对局，荷官居中发牌。优化掼蛋、斗地主与德州决策。",
     "android": {
-      "version": "1.01",
-      "versionCode": 158,
+      "version": "1.02",
+      "versionCode": 159,
       "name": "Guandan-V13.apk",
-      "size": 7541655,
-      "url": "https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.01/Guandan-V13.apk",
-      "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.01/Guandan-V13.apk",
-      "sha256": "691add581efbe1d57bb4e16476a83bed51cf698c08be270e1b08025880e4ca5b"
+      "size": 21796428,
+      "url": "https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.02/Guandan-V13.apk",
+      "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.02/Guandan-V13.apk",
+      "sha256": "37ab4be4d544854f7d9e409e880239ce694e282f00b21dcf88e73ac44312b62b"
     },
     "pc": {
-      "version": "1.01",
-      "versionCode": 158,
+      "version": "1.02",
+      "versionCode": 159,
       "name": "Guandan-PC.zip",
-      "size": 15711426,
-      "url": "https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.01/Guandan-PC.zip",
-      "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.01/Guandan-PC.zip",
-      "sha256": "71e8c223793bd923eb18fa7146f60e5eedeff378670f06fb33fda0215182b10c"
+      "size": 44225427,
+      "url": "https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.02/Guandan-PC.zip",
+      "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.02/Guandan-PC.zip",
+      "sha256": "019cda898ab45401aa68f2657e56f762c4899a0ef55270b0a87c70141db1d119"
     },
     "web": {
-      "version": "1.01",
-      "versionCode": 158,
+      "version": "1.02",
+      "versionCode": 159,
       "name": "Guandan-Web-Standalone.html",
-      "size": 8748718,
-      "url": "https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.01/Guandan-Web-Standalone.html",
-      "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.01/Guandan-Web-Standalone.html",
-      "sha256": "b71e1eeecdb9dc64f354f29ddaefc379401af9a0dba4614c1eec409fc66b0bc7"
+      "size": 27749298,
+      "url": "https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.02/Guandan-Web-Standalone.html",
+      "mirrorUrl": "https://gh-proxy.com/https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.02/Guandan-Web-Standalone.html",
+      "sha256": "739690ffd52982401ebd26222b643492973ca47ccec52b3a3822c71ccb3395fd"
     }
   }
 }
