@@ -1,35 +1,30 @@
 # 纸牌游戏大厅
 
-支持掼蛋、三人和四人斗地主、德州扑克，提供单机练习、局域网及因特网联机。
+掼蛋、三人和四人斗地主、德州扑克。支持单机和联机，德州仅用虚拟积分。
 
-[最新发行版 V1.05](https://github.com/896672459-pixel/guandan-game/releases/tag/hall-v1.05) · [安卓下载](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.05/Guandan-V13.apk) · [Windows下载](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.05/Guandan-PC.zip) · [网页下载](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.05/Guandan-Web-Standalone.html) · [历史版本](https://github.com/896672459-pixel/guandan-game/releases)
+[安卓版 APK](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.06/Guandan-V13.apk) · [Windows ZIP](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.06/Guandan-PC.zip) · [单文件网页](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.06/Guandan-Web-Standalone.html)
 
-## 纸牌游戏大厅 V1.05
+## 纸牌游戏大厅 V1.06
 
-打开「皮肤鉴赏 → 人物皮肤」，点图片看大图，点「使用」换装。牌局中也可从「设置 → 游戏设置」切换。斗地主和德州扑克分别保存选择，重启后沿用。
+- 牌面保留简易和经典。已下线的牌面会自动切回简易，牌谱、人物、桌布及上传设置沿用原选择。
+- 在「设置 → 游戏设置 → 版权与许可」可查看素材来源及第三方许可。云翼龙娘系列可供三人、四人斗地主和 2 到 9 人德州扑克选用。
+- 使用自选头像时，请先确认拥有图片使用权和必要的肖像许可。加入房间后头像会向同桌显示。
+- 新用户默认开启公开牌谱上传。结算后上传发牌、操作、时间、结果和客户端标识摘要，用于公开查询和 AI 训练。可在游戏设置关闭。关闭不会删除以前上传的内容。
 
-- 斗地主支持 D1 樱花长廊、D2 雨后庭院、D3 城市夜色，三人和四人桌共用。D0 可换回原漫画牌桌。
-- 德州支持 T1 伸手发牌、T2 指尖悬牌、T3 龙翼持牌，适用于 2 至 9 人桌。T0 可换回云舒。
-- 首次使用默认 D2 和 T1。六套 GPT 龙娘皮肤可离线使用，原有牌面、牌桌配色和掼蛋玩法保留。
+## 更新与安装
 
-从 V1.03 升级还会获得四人斗地主、房间规则、聊天、分栏设置、教学和习题。德州仅用虚拟积分。
+原掼蛋和纸牌游戏大厅的安卓、Windows 用户可从首页检查更新。为兼容旧客户端，数字标签 V1.06.0 与正式标签 hall-v1.06 提供相同文件。安装后显示 V1.06，内部版本码 163。无需安装中间版本。
 
-**牌谱隐私**　首次使用默认开启云端牌谱上传。牌谱包含各家手牌、操作与结果，公开上传用于 AI 训练，不含聊天内容。可在「设置 → 游戏设置」关闭。已保存的关闭选择继续有效。
+安卓请保留旧应用并确认覆盖安装。Windows 请退出旧程序后将 ZIP 完整解压到新目录，运行「纸牌游戏大厅.exe」，避免旧图片文件残留。网页版下载单文件后在浏览器中打开。
 
-安卓请保留旧应用并确认覆盖安装。Windows 请退出旧程序，完整解压并运行「纸牌游戏大厅.exe」。网页单文件下载后用 Edge 或 Chrome 打开。建议同桌玩家都更新到相同版本。
-
-GPT 龙娘角色原案 ZipZipPipe。幽灵龙翼 @798145343h，樱花长廊 c'x。美术素材版权归原作者所有。
-
-## 在线更新
-
-原掼蛋 V1.13 至 V1.15 和大厅 V1.00 至 V1.04 的安卓、Windows 客户端可使用首页的「检查更新」直接升级。无需安装中间版本或手动配置公网源。
-
-更新框显示的 [V1.05.0](https://github.com/896672459-pixel/guandan-game/releases/tag/v1.05.0) 为兼容标签，安装后为 V1.05，版本码 162。
-
-## SHA-256
+## 文件校验
 
 ```text
-d717ab4e6cbec642c955ad5af8e2fa275dab6170edaad512635e546c12a0d562  Guandan-V13.apk
-22294c7abec3f5d2471d8a9a041e2b9a40cb156bcb4ef0ed81cbc2f93fcf410a  Guandan-PC.zip
-d3262188b0ea0378154466a99451ae4dad96eb350d482c5c3f5b9aa500f6495e  Guandan-Web-Standalone.html
+471253893a86eaf20477925f24073dcbd4895390c6229f97fe3b14f7ed23b8c4  Guandan-V13.apk
+08fe638e68d7e9102a22177a0f9665ad82aa2d55556fdec76bbced60142791d0  Guandan-PC.zip
+a3ac129c6c8905a29586c05058c593e8ef4966a4c8daa9ef40c209be007504fa  Guandan-Web-Standalone.html
 ```
+
+## 素材与反馈
+
+部分画面经 AI 辅助制作。云翼龙娘角色原案为 ZipZipPipe，幽灵龙翼为 @798145343h，樱花长廊署名 c'x。详情见应用内版权与许可。反馈请通过 [Issues](https://github.com/896672459-pixel/guandan-game/issues) 提交，勿公开个人信息或私密素材。
