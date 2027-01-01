@@ -1,33 +1,35 @@
 # 纸牌游戏大厅
 
-原掼蛋跨平台联机版。支持掼蛋、斗地主、德州扑克，可单机练习、局域网联机或因特网联机。
+支持掼蛋、三人和四人斗地主、德州扑克，提供单机练习、局域网及因特网联机。
 
-[纸牌游戏大厅 V1.03](https://github.com/896672459-pixel/guandan-game/releases/tag/hall-v1.03) · [历史版本](https://github.com/896672459-pixel/guandan-game/releases)
+[最新发行版 V1.05](https://github.com/896672459-pixel/guandan-game/releases/tag/hall-v1.05) · [安卓下载](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.05/Guandan-V13.apk) · [Windows下载](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.05/Guandan-PC.zip) · [网页下载](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.05/Guandan-Web-Standalone.html) · [历史版本](https://github.com/896672459-pixel/guandan-game/releases)
 
-## 本版更新
+## 纸牌游戏大厅 V1.05
 
-- 斗地主换上滨水城市牌桌，右上方常驻记牌器，叫分结束后揭示底牌。横屏单排手牌，竖屏双排。
-- 横划选牌后可固定牌组或拆组。一键理牌保留手动组合，点组名整组选牌。按大小可在点数与牌组间切换。
-- 斗地主和德州扑克采用掼蛋风格的操作按钮。保留 14 套牌面和 2 至 9 人德州扑克虚拟积分桌。
+打开「皮肤鉴赏 → 人物皮肤」，点图片看大图，点「使用」换装。牌局中也可从「设置 → 游戏设置」切换。斗地主和德州扑克分别保存选择，重启后沿用。
 
-## 下载与安装
+- 斗地主支持 D1 樱花长廊、D2 雨后庭院、D3 城市夜色，三人和四人桌共用。D0 可换回原漫画牌桌。
+- 德州支持 T1 伸手发牌、T2 指尖悬牌、T3 龙翼持牌，适用于 2 至 9 人桌。T0 可换回云舒。
+- 首次使用默认 D2 和 T1。六套 GPT 龙娘皮肤可离线使用，原有牌面、牌桌配色和掼蛋玩法保留。
 
-| 平台 | 下载 | 使用方法 |
-| --- | --- | --- |
-| 安卓 | [Guandan-V13.apk](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.03/Guandan-V13.apk) | 保留旧包名和签名。按系统提示覆盖安装，无需先卸载。 |
-| Windows | [Guandan-PC.zip](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.03/Guandan-PC.zip) | 退出旧版，完整解压后运行「纸牌游戏大厅.exe」，保留同目录下的 pc 文件夹。 |
-| 网页 | [Guandan-Web-Standalone.html](https://github.com/896672459-pixel/guandan-game/releases/download/hall-v1.03/Guandan-Web-Standalone.html) | 下载单文件后用 Edge 或 Chrome 打开。 |
+从 V1.03 升级还会获得四人斗地主、房间规则、聊天、分栏设置、教学和习题。德州仅用虚拟积分。
+
+**牌谱隐私**　首次使用默认开启云端牌谱上传。牌谱包含各家手牌、操作与结果，公开上传用于 AI 训练，不含聊天内容。可在「设置 → 游戏设置」关闭。已保存的关闭选择继续有效。
+
+安卓请保留旧应用并确认覆盖安装。Windows 请退出旧程序，完整解压并运行「纸牌游戏大厅.exe」。网页单文件下载后用 Edge 或 Chrome 打开。建议同桌玩家都更新到相同版本。
+
+GPT 龙娘角色原案 ZipZipPipe。幽灵龙翼 @798145343h，樱花长廊 c'x。美术素材版权归原作者所有。
 
 ## 在线更新
 
-- 原掼蛋 V1.13、V1.14、V1.15 和大厅 V1.00、V1.01、V1.02 的安卓、Windows 客户端在首页点「检查更新」即可直升 V1.03。使用默认更新源，无需安装中间版本或手动填写地址。
-- 更新弹窗显示的 [V1.03.0](https://github.com/896672459-pixel/guandan-game/releases/tag/v1.03.0) 是数字兼容标签，安装后为 V1.03。两个入口的文件完全相同，版本码均为 160。已安装大厅 V1.03 的用户无需重复更新。
-- 安卓请确认覆盖安装，Windows 请退出旧程序并完整解压后运行。联机前请同桌玩家都升级到同一版本。
+原掼蛋 V1.13 至 V1.15 和大厅 V1.00 至 V1.04 的安卓、Windows 客户端可使用首页的「检查更新」直接升级。无需安装中间版本或手动配置公网源。
+
+更新框显示的 [V1.05.0](https://github.com/896672459-pixel/guandan-game/releases/tag/v1.05.0) 为兼容标签，安装后为 V1.05，版本码 162。
 
 ## SHA-256
 
 ```text
-29e6f8f135cceb655e90dbde9698501677ef00583015a1b046a180598ff29051  Guandan-V13.apk
-07fcb1c3ce122840796569570cf057f9a6c69455f56599ff4d48a36b2d131630  Guandan-PC.zip
-3440df7667258b9e8587a190fcf648429f9d32d0586d5d4ca07106a45d9d41aa  Guandan-Web-Standalone.html
+d717ab4e6cbec642c955ad5af8e2fa275dab6170edaad512635e546c12a0d562  Guandan-V13.apk
+22294c7abec3f5d2471d8a9a041e2b9a40cb156bcb4ef0ed81cbc2f93fcf410a  Guandan-PC.zip
+d3262188b0ea0378154466a99451ae4dad96eb350d482c5c3f5b9aa500f6495e  Guandan-Web-Standalone.html
 ```
